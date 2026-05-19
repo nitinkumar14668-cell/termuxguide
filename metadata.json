@@ -1,0 +1,6 @@
+{
+  "name": "Termux Tools Guide",
+  "description": "A comprehensive directory and guide for Termux tool installation commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
